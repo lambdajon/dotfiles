@@ -46,6 +46,7 @@ in
 
     inputs.relago.nixosModules.default
     inputs.nix-data.nixosModules.nix-data
+    inputs.determinate.nixosModules.default
 
     # TODO: re-enable once secrets/vicub.yaml has ssh_private_key / ssh_public_key
     # (import ../../modules/nixos/sops.nix {
