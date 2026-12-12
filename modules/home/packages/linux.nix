@@ -8,5 +8,6 @@
     xdg-utils
     flameshot
     docker-compose
+    sniffnet
   ];
 }
