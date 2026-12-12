@@ -27,10 +27,12 @@ in
       hpkgs.hlint
     ];
 
-    vscode.extensions = with pkgs.vscode-extensions; [
-      haskell.haskell
-      justusadam.language-haskell
-    ];
+    vscode.extensions =
+      with pkgs.vscode-extensions;
+      [
+        haskell.haskell
+        justusadam.language-haskell
+      ];
     vscode.userSettings = {
       haskell.formattingProvider = "fourmolu";
       haskell.manageHLS = "PATH";

@@ -56,7 +56,6 @@
 
   networking.useDHCP = lib.mkDefault true;
 
-
   services.udev.extraRules = ''
     ACTION=="add|change", KERNEL=="nvme[0-9]*", ATTR{queue/scheduler}="none"
   '';

@@ -1,26 +1,27 @@
--- |
--- Module: XMonadConfig.GruvboxMaterial
--- Author: Jasmine Marie Wilson
---
--- Creates xmobar escape codes for use in our status bar,
--- Based on Gruvbox Material Dark and Hard by sainnhe.
-module XMonadConfig.GruvboxMaterial
-( background
-, foreground
-, bg0
-, bg1
-, fg0
-, fg1
-, red
-, orange
-, yellow
-, green
-, aqua
-, blue
-, purple
-, grey0
-, grey1
-, grey2
+{- |
+Module: XMonadConfig.GruvboxMaterial
+Author: Jasmine Marie Wilson
+
+Creates xmobar escape codes for use in our status bar,
+Based on Gruvbox Material Dark and Hard by sainnhe.
+-}
+module XMonadConfig.GruvboxMaterial (
+    background,
+    foreground,
+    bg0,
+    bg1,
+    fg0,
+    fg1,
+    red,
+    orange,
+    yellow,
+    green,
+    aqua,
+    blue,
+    purple,
+    grey0,
+    grey1,
+    grey2,
 ) where
 
 import XMonad.Hooks.StatusBar.PP (xmobarColor)
