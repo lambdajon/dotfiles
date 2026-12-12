@@ -103,7 +103,8 @@ in
     enable = true;
     nix-config = "/home/${personal.username}/dotfiles";
   };
-
+  
+  environment.systemPackages = with pkgs; [ disko ];
   # sops.secrets.ssh_private_key = {
   #   path = "/home/${personal.username}/.ssh/id_ed25519";
   #   owner = personal.username;
@@ -136,6 +137,7 @@ in
         ../../modules/home/tools/misc.nix
         ../../modules/home/tools/fastfetch.nix
         ../../modules/home/tools/dev.nix
+        ../../modules/home/packages/linux.nix
         (import ../../modules/home/tools/git.nix {
           name = personal.username;
           email = personal.email;
@@ -153,7 +155,6 @@ in
           nixfmt-rfc-style
           stylua
         ]);
-
       home = {
         username = personal.username;
         homeDirectory = "/home/${personal.username}";
