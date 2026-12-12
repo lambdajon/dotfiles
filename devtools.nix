@@ -37,7 +37,7 @@ in
         {
           name = "haskell-debugger-extension";
           publisher = "Well-Typed";
-          version = "0.15.0.0";
+          version = "0.15.0";
           sha256 = "sha256-Cx1EaxPthfG5mkOwzjDLM80QXikuGo3++L9Ylen/N1s=";
         }
       ];
