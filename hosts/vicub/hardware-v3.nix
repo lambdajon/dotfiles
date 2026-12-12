@@ -32,7 +32,10 @@
     extraModulePackages = [ ];
     initrd = {
       systemd.enable = true;
-      kernelModules = [ "nvme" "btrfs" ];
+      kernelModules = [
+        "nvme"
+        "btrfs"
+      ];
       availableKernelModules = [
         "xhci_pci"
         "thunderbolt"
@@ -102,7 +105,9 @@
   nixpkgs.overlays = [
     (_: prev: {
       llvmPackages_21 = prev.llvmPackages_21 // {
-        llvm = prev.llvmPackages_21.llvm.overrideAttrs (_: { doCheck = false; });
+        llvm = prev.llvmPackages_21.llvm.overrideAttrs (_: {
+          doCheck = false;
+        });
       };
     })
   ];

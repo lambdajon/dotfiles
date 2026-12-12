@@ -1,11 +1,11 @@
 cabal-version: 3.0
-name: xmonad-config
-version: 0.1.0.0
-license: MIT
-author: Jasmine Marie Wilson
-maintainer: its.jassy@pm.me
-category: System
-synopsis: My personal xmonad + xmobar configuration
+name:          xmonad-config
+version:       0.1.0.0
+license:       MIT
+author:        Jasmine Marie Wilson
+maintainer:    its.jassy@pm.me
+category:      System
+synopsis:      My personal xmonad + xmobar configuration
 
 common shared
   ghc-options:
@@ -31,40 +31,40 @@ common shared
     ViewPatterns
 
   build-depends:
-      aeson
+    , aeson
     , async
-    , base 
+    , base
     , data-default
     , directory
     , filepath
     , mtl
     , optics-core
     , profunctors
-    , relude 
+    , relude
     , shower
     , time
     , with-utf8
 
-  hs-source-dirs: src
-  default-language: GHC2021
+  hs-source-dirs:     src
+  default-language:   GHC2021
 
 executable xmobar
-  import: shared
-  ghc-options: -threaded
+  import:        shared
+  ghc-options:   -threaded
   build-depends:
-      xmobar
+    , xmobar
     , xmonad-contrib
 
   other-modules: XMonadConfig.GruvboxMaterial
-  main-is: xmobar.hs
+  main-is:       xmobar.hs
 
 executable xmonad
-  import: shared
+  import:        shared
   build-depends:
-      containers
+    , containers
     , X11
     , xmonad
     , xmonad-contrib
 
   other-modules: XMonadConfig.GruvboxMaterial
-  main-is: xmonad.hs
+  main-is:       xmonad.hs

@@ -54,15 +54,26 @@ in
                   };
                   "@nix" = {
                     mountpoint = "/nix";
-                    mountOptions = commonMountOptions ++ [ "subvol=@nix" "nodev" ];
+                    mountOptions = commonMountOptions ++ [
+                      "subvol=@nix"
+                      "nodev"
+                    ];
                   };
                   "@log" = {
                     mountpoint = "/var/log";
-                    mountOptions = commonMountOptions ++ [ "subvol=@log" "nodev" "nosuid" ];
+                    mountOptions = commonMountOptions ++ [
+                      "subvol=@log"
+                      "nodev"
+                      "nosuid"
+                    ];
                   };
                   "@snapshots" = {
                     mountpoint = "/.snapshots";
-                    mountOptions = commonMountOptions ++ [ "subvol=@snapshots" "nodev" "nosuid" ];
+                    mountOptions = commonMountOptions ++ [
+                      "subvol=@snapshots"
+                      "nodev"
+                      "nosuid"
+                    ];
                   };
                 };
               };

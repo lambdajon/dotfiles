@@ -100,8 +100,8 @@ in
 
   # Override module defaults
   security.sudo.wheelNeedsPassword = lib.mkForce false;
-  sops.secrets.github_token = {};
-  sops.secrets.some_password = {};
+  sops.secrets.github_token = { };
+  sops.secrets.some_password = { };
 
   home-manager.users.${personal.username} =
     { ... }:
@@ -121,8 +121,8 @@ in
           name = personal.username;
           email = personal.email;
         })
-        
-        ./../modules/home/sops.nix  
+
+        ./../modules/home/sops.nix
       ];
 
       home.packages = D.rust.core;
