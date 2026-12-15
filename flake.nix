@@ -127,5 +127,10 @@
           };
         }
       );
+
+      hydraJobs = {
+        nixos = lib.mapAttrs (_: host: host.config.system.build.toplevel) self.nixosConfigurations;
+        devShells = lib.mapAttrs (_: shells: shells.default) self.devShells;
+      };
     };
 }
