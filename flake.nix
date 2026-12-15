@@ -40,7 +40,7 @@
     # Hyprland (wayland WM)
     hyprland.url = "github:hyprwm/Hyprland";
 
-    relago.url = "git+https://git.oss.uzinfocom.uz/xinux/relago";
+    relago.url = "git+https://git.oss.uzinfocom.uz/xinux/relago?ref=introduce-daemon-redesign";
 
     # Zen browser
     zen-browser = {
