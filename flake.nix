@@ -56,6 +56,11 @@
 
     # Determinate Nix (don't override its nixpkgs, so its binary cache hits)
     determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
+    
+    crash = {
+      url = "git+https://git.oss.uzinfocom.uz/xinux/crash";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

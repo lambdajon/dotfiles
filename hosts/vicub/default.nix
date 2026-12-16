@@ -47,7 +47,7 @@ in
     inputs.relago.nixosModules.default
     inputs.nix-data.nixosModules.nix-data
     inputs.determinate.nixosModules.default
-
+    inputs.crash.nixosModules.c-segfault 
     # TODO: re-enable once secrets/vicub.yaml has ssh_private_key / ssh_public_key
     # (import ../../modules/nixos/sops.nix {
     #   secretsFile = ../../secrets/vicub.yaml;
@@ -104,6 +104,7 @@ in
     nix-config = "/home/${personal.username}/dotfiles";
   };
   
+  # services.xinux-c-segfault.enable = true;
   environment.systemPackages = with pkgs; [ disko ];
   # sops.secrets.ssh_private_key = {
   #   path = "/home/${personal.username}/.ssh/id_ed25519";
