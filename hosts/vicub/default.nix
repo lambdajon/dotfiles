@@ -105,7 +105,10 @@ in
   };
   
   # services.xinux-c-segfault.enable = true;
-  environment.systemPackages = with pkgs; [ disko ];
+  environment.systemPackages = [
+    pkgs.disko
+    inputs.relago.packages.${pkgs.stdenv.hostPlatform.system}.relago
+  ];
   # sops.secrets.ssh_private_key = {
   #   path = "/home/${personal.username}/.ssh/id_ed25519";
   #   owner = personal.username;
