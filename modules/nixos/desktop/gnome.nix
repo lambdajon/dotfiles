@@ -145,7 +145,7 @@
       gnome-builder
       devhelp
       sysprof
-
+      d-spy
       # Modding
       dconf-editor
       gnome-tweaks

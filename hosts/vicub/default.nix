@@ -19,6 +19,7 @@ let
     "admins"
     "libvirtd"
     "kvm"
+    "relago"
   ];
 in
 {
@@ -102,9 +103,10 @@ in
   services.relago = {
     enable = true;
     nix-config = "/home/${personal.username}/dotfiles";
+    users = [personal.username];
   };
   
-  # services.xinux-c-segfault.enable = true;
+  services.xinux-c-segfault.enable = true;
   
   environment.systemPackages = [
     pkgs.disko
